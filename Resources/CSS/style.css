@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: "Courier New", monospace;
+    text-align: center;
+    color: white;
+    background-color: #140b2d;
+}
+
+header {
+    background-color:#241447;
+    padding: 25px;
+    border-bottom: 3px solid #FE019A;
+    
+}
+
+h1 {
+    color:#39d5ff;
+    text-shadow:0px 1px 2px #39d5ff;
+
+
+}
+
+h2, h3 {
+    color:#39d5ff;
+    text-shadow:0px 1px 2px #39d5ff;
+
+}
+p{
+color:#39d5ff;
+text-shadow:0px 1px 2px #FE019A;
+}
+
+.games {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:15px;
+    padding: 20px;
+} 
+
+.game-card {
+flex-direction:column;
+justify-content:center;
+align-items:center;
+    background-color: #241447;
+    color:#39d5ff;
+    padding: 20px;
+    width: 200px;
+    border: 2px solid #39d5ff;
+    border-radius: 8px;
+}
+
+
+a {
+    display: inline-block;
+    background-color:#FE019A;
+    color: #140b2d;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    text-align:center;
+    
+}
+
+a:hover {
+  transition:1s;
+    background-color: #39d5ff;
+    font-size:22px;
+}
+
+footer {
+    margin-top: 30px;
+ height:auto;
+    padding: 20px;
+    color:#FE019A;
+    border:5px solid #241447;
+    border-radius:4px;
+    background-color:#241447;
+}
+

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<header>
+  <h1>Tic Tac Toe</h1>
+    <nav>
+      <section>
+        <a href="index.html">Home</a>
+        <a href="snake.html">Snake</a>
+        <link href="tictactoe.css" rel="stylesheet">
+        <script src="tictactoe.js"></script>
+      </section>
+    </nav>
+</header>
+
+<body> 
+    <section>
+        <h2>Players</h2>
+        <form>
+            <input type="text" placeholder="Player 1">
+            <input type="text" placeholder="Player 2">
+         <button>Start Game</button>
+        </form>
+    </section>
+
+    <section>
+      <table> 
+      <tr>
+        <h2>Scores</h2>
+  </tr>
+  <tr>
+       <td>Player One:</td> 
+        </tr>
+      <tr>
+      <td>Player Two:</td> 
+      </tr> 
+        </table>
+    </section> 
+
+  <section>
+        <h2>Tic Tac Toe Board</h2>
+  <section class="games">
+
+    <div class="Board">
+        <div class="board bottom right"></div>
+        <div class="board bottom right"></div>
+        <div class="board bottom"></div>
+    </div>
+
+    <div class="Board">
+        <div class="board bottom right"></div>
+        <div class="board bottom right"></div>
+        <div class="board bottom"></div>
+    </div>
+
+    <div class="Board">
+        <div class="board right"></div>
+        <div class="board right"></div>
+        <div class="board"></div>
+    </div>
+
+    <button onclick="restartGame()">Restart</button>
+</section> 
+</section>
+
+<script src="tictactoe.js"></script>
+
+</body>
+</html>
