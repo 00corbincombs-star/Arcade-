@@ -1,46 +1,84 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Snake</title>
+
+    <link href="./Resources/CSS/snake.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="./Resources/Scripts/snake.js" defer></script>
 </head>
 
 <body>
-<header>
-    <h1>Snake</h1>
-    <section>
-        <a href="./index.html">Home</a>
-        <a href="./TicTacToe.html">Tic Tac Toe</a> 
-        <a href="./Resources/CSS/snake.css" rel="stylesheet"></a>
-        <a href="./Resources/Scripts/snake.js"></a>
-        
-    </section>
-</header>
+    <header>
+        <h1><i class="fa-solid fa-staff-snake"></i> Snake</h1>
 
-<main>
-    <section>
-        <h2>Player</h2>
-       <input placeholder="Player Name">
-            <button>Start</button>
-    </section>
+        <nav>
+            <section>
+                <a href="./index.html">
+                    <i class="fa-solid fa-house"></i> Home
+                </a>
 
-    <section>
-        <h2>High Scores</h2>
-        <table>
-          <tr>Score:</tr>
-        </table>
-    </section>
+                <a href="./TicTacToe.html">
+                    <i class="fa-solid fa-gamepad"></i> Tic Tac Toe
+                </a>
+            </section>
+        </nav>
+    </header>
 
-    <section>
-        <h2>Game</h2>
+    <main>
         <section>
-            <p>Snake game will appear here.</p>
-        </section>
-    </section>
-</main>
+            <h2><i class="fa-solid fa-user"></i> Player</h2>
 
-<footer>
-    <p>2026</p> 
-</footer>
+            <input type="text" placeholder="Player Name" id="playerName">
+
+            <button onclick="startGame()">
+                <i class="fa-solid fa-play"></i> Start
+            </button>
+        </section>
+        <section>
+            <h2><i class="fa-solid fa-trophy"></i> High Scores</h2>
+
+            <table>
+                <tr>
+                    <th>Player</th>
+                    <th>Score</th>
+                </tr>
+
+                <tr>
+                    <td id="highScoreName">---</td>
+                    <td id="highScore">0</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2><i class="fa-solid fa-gamepad"></i> Game</h2>
+
+            <p>Use WASD to control your snake!</p>
+
+            <h3 id="score">Score: 0</h3>
+
+            <div id="game">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+            </div>
+
+            <button onclick="startGame()">
+                <i class="fa-solid fa-rotate-right"></i> Restart
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><i class="fa-regular fa-copyright"></i> 2026 Retro Arcade</p>
+    </footer>
+
 </body>
 </html>
 
